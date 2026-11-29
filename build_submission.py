@@ -9,7 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 TARGET = ROOT.parent / "assessment-submission.zip"
-SKIP_DIRS = {".venv", "venv", "__pycache__", ".pytest_cache", ".git", "index"}
+SKIP_DIRS = {".venv", "venv", "__pycache__", ".pytest_cache", ".git", ".dist", "index"}
 KEY = re.compile(rb"AIza[0-9A-Za-z_\-]{30,}|AQ\.[0-9A-Za-z_\-]{30,}|sk-[A-Za-z0-9_\-]{30,}")
 
 
@@ -19,6 +19,8 @@ def wanted(path: Path) -> bool:
         return False
     name = path.name
     if name != ".env.example" and (name == ".env" or name.startswith(".env.") or name.endswith(".env")):
+        return False
+    if name == "final-checklist.md":  # personal working notes
         return False
     return not name.endswith((".log", ".pyc", ".zip"))
 
