@@ -1,12 +1,10 @@
 # AI tool disclosure
 
-> **DRAFT: the candidate must complete the marked fields before submission.**
-
 ## Tools used
 | Tool | How it was used |
 |---|---|
 | **Claude Code** (Anthropic) | Coding assistant working in the project folder |
-| **ChatGPT** (OpenAI) | `[CANDIDATE TO CONFIRM: what you used it for, or remove this row if you did not use it]` |
+| **ChatGPT** (OpenAI) | Planning, understanding the brief and drafting prompts |
 
 ## What Claude Code did
 - Read the assessment brief and proposed the architecture and technology choices.
@@ -15,18 +13,19 @@
 - Ran the tests and live Gemini evaluations, audited the code, and fixed defects found.
 - Read the live answers when summarising results. This is not an independent human review.
 - Tested the running applications in a browser (Claude in Chrome) and fixed defects found that way.
+- Made the demonstration video: scripted the browser to record the applications, built the title and summary scenes
+  with HyperFrames, and wrote the narration.
+
+## Demonstration video
+The narration is a **computer-generated voice** (Kokoro text-to-speech, run locally), not mine. The screen recordings
+show the real applications and were driven by a script. The failures shown in Project 3 were injected on purpose.
 
 ## AI used inside the applications
 Both applications call a configurable LLM (`gemini-3.5-flash-lite` in the recorded runs). Project 1 also runs local
 Sentence Transformers models for embeddings and optional reranking.
 
 ## My contribution
-Fill in only what you actually did. Delete lines that do not apply.
-
-- Problem selection: `[CONFIRM]`
-- Requirements and direction given to the AI tools: `[CONFIRM]`
-- Code or documents I read and can explain: `[LIST FILES, OR "none yet"]`
-- Things I ran myself (apps, tests, evaluations): `[LIST]`
-- Changes I made by hand: `[LIST, OR "none"]`
-- Decisions I made or changed: `[LIST]`
-- Demonstration recorded by me: `[YES / NO]`
+- Chose Problem Statements 1 and 3 and gave the AI tools their requirements and direction.
+- Ran the applications and tested them.
+- Reported bugs for the AI tool to fix.
+- Read some of the code and documents.
