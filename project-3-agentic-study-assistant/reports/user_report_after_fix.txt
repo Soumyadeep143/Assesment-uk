@@ -1,0 +1,24 @@
+﻿> Make a ai/ml study plan for 50 hours
+   classifier: {"actions": ["study_plan"], "slots": {"subject": "ai/ml", "available_hours": 50.0}}
+   PLAN subject='ai/ml' hours=50.0 topics=['Python Fundamentals for Data Science', 'Introduction to AI and Machine Learning Concepts', 'Data Preprocessing and Exploratory Data Analysis', 'Supervised Learning: Regression', 'Supervised Learning: Classification', 'Unsupervised Learning', 'Model Evaluation and Improvement']
+> python study plan
+   classifier: {"actions": ["study_plan"], "slots": {"subject": "python"}}
+    needs_clarification | To build your study plan, please tell me how many hours you have in total.
+> 30 hours
+   classifier: {"actions": ["study_plan"], "slots": {"subject": "python", "available_hours": 30.0}}
+   PLAN subject='python' hours=30.0 topics=['Python Basics and Setup', 'Control Flow', 'Functions and Scope', 'Data Structures', 'File Handling and Basic Error Handling']
+> ai/ml
+   classifier: {"actions": ["study_plan"], "slots": {"subject": "ai/ml"}}
+    needs_clarification | To build your study plan, please tell me how many hours you have in total.
+> 50
+   classifier: {"actions": ["study_plan"], "slots": {"available_hours": 50.0}}
+   PLAN subject='ai/ml' hours=50.0 topics=['Python for Data Science', 'Data Preprocessing and Exploratory Data Analysis', 'Introduction to Machine Learning Concepts', 'Supervised Learning: Regression', 'Supervised Learning: Classification', 'Unsupervised Learning', 'Model Evaluation and Tuning']
+> java
+   classifier: {"actions": ["study_plan"], "slots": {"subject": "java"}}
+    needs_clarification | To build your study plan, please tell me how many hours you have in total.
+> 9
+   classifier: {"actions": ["study_plan"], "slots": {"subject": "java", "available_hours": 9.0}}
+   PLAN subject='java' hours=9.0 topics=['Java Basics and Setup', 'Control Flow Statements', 'Object-Oriented Programming Foundations', 'Arrays and Strings', 'Exception Handling']
+> goa plan
+   classifier: {"actions": ["study_plan"], "slots": {"subject": "java", "available_hours": 9.0}}
+    needs_clarification | To build your study plan, please tell me which subject or skill you want to study and how many hours you have in total.

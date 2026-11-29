@@ -1,0 +1,660 @@
+{
+  "run_at": "2026-11-29T06:52:05+00:00",
+  "python": "3.11.3",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "settings": {
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "chunk_size": 900,
+    "chunk_overlap": 150,
+    "min_similarity": 0.48
+  },
+  "result": {
+    "queries": 15,
+    "chunks": 17,
+    "repeats": 5,
+    "methods": {
+      "keyword": {
+        "precision@1": 0.933,
+        "recall@1": 0.9,
+        "precision@3": 0.333,
+        "recall@3": 0.933,
+        "precision@4": 0.25,
+        "recall@4": 0.933,
+        "mrr@4": 0.933,
+        "latency_ms_median": 0.07,
+        "latency_ms_p95": 1.32,
+        "missed_at_4": [
+          "t03"
+        ],
+        "per_query": [
+          {
+            "id": "t01",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t02",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t03",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              false,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t04",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t05",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t06",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t07",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true
+            ]
+          },
+          {
+            "id": "t08",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true
+            ]
+          },
+          {
+            "id": "t09",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false
+            ]
+          },
+          {
+            "id": "t10",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t11",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false
+            ]
+          },
+          {
+            "id": "t12",
+            "relevant_chunks": 2,
+            "ranks_relevant": [
+              true,
+              true,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t13",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false
+            ]
+          },
+          {
+            "id": "t14",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t15",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false
+            ]
+          }
+        ]
+      },
+      "semantic": {
+        "precision@1": 1.0,
+        "recall@1": 0.967,
+        "precision@3": 0.356,
+        "recall@3": 1.0,
+        "precision@4": 0.267,
+        "recall@4": 1.0,
+        "mrr@4": 1.0,
+        "latency_ms_median": 85.15,
+        "latency_ms_p95": 191.58,
+        "missed_at_4": [],
+        "per_query": [
+          {
+            "id": "t01",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t02",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t03",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t04",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t05",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t06",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t07",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t08",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t09",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t10",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t11",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t12",
+            "relevant_chunks": 2,
+            "ranks_relevant": [
+              true,
+              true,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t13",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t14",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t15",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false,
+              false
+            ]
+          }
+        ]
+      },
+      "hybrid": {
+        "precision@1": 1.0,
+        "recall@1": 0.967,
+        "precision@3": 0.356,
+        "recall@3": 1.0,
+        "precision@4": 0.267,
+        "recall@4": 1.0,
+        "mrr@4": 1.0,
+        "latency_ms_median": 80.46,
+        "latency_ms_p95": 121.18,
+        "missed_at_4": [],
+        "per_query": [
+          {
+            "id": "t01",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t02",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t03",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t04",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t05",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t06",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t07",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t08",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t09",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t10",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t11",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t12",
+            "relevant_chunks": 2,
+            "ranks_relevant": [
+              true,
+              true,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t13",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t14",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t15",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false,
+              false
+            ]
+          }
+        ]
+      },
+      "hybrid+rerank": {
+        "precision@1": 1.0,
+        "recall@1": 0.967,
+        "precision@3": 0.356,
+        "recall@3": 1.0,
+        "precision@4": 0.267,
+        "recall@4": 1.0,
+        "mrr@4": 1.0,
+        "latency_ms_median": 1397.83,
+        "latency_ms_p95": 2055.2,
+        "missed_at_4": [],
+        "per_query": [
+          {
+            "id": "t01",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t02",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t03",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t04",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t05",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t06",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t07",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t08",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t09",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t10",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t11",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t12",
+            "relevant_chunks": 2,
+            "ranks_relevant": [
+              true,
+              true,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t13",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t14",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "id": "t15",
+            "relevant_chunks": 1,
+            "ranks_relevant": [
+              true,
+              false,
+              false,
+              false
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

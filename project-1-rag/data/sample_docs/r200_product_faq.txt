@@ -1,0 +1,16 @@
+VELTRIX R200 WAREHOUSE ROBOT - FREQUENTLY ASKED QUESTIONS
+
+Battery and charging
+The R200 runs for 9 hours on a full charge and recharges from empty in 2 hours. It returns to the dock on its own when the battery falls below 15 percent.
+
+Payload and speed
+The maximum payload is 120 kilograms. The top speed is 1.8 metres per second, reduced to 0.5 metres per second when a person is detected nearby.
+
+Warranty
+The standard warranty covers 24 months of parts and labour. The battery is covered for 12 months.
+
+Operating environment
+The R200 is designed for indoor use between 5 and 40 degrees Celsius. It is not rated for wet floors or outdoor operation.
+
+Error codes
+Error E14 means the lidar sensor is obstructed: wipe the sensor window and restart. Error E27 means a wheel motor has overheated: let the robot rest for 20 minutes.

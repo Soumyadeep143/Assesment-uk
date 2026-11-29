@@ -1,0 +1,37 @@
+{
+ "_note": "Written before any similarity score was computed, by the same author as the code and test set. Used together with the 'dev' queries to choose MIN_SIMILARITY. Never mixed with the 'test' queries. Selection rule (fixed in advance): the lowest 'best similarity to a relevant chunk' over the answerable calibration queries, minus 0.02, rounded down to two decimals.",
+ "queries": [
+  {"id": "c01", "q": "How much written notice is needed to leave while still on probation?", "files": ["employee_handbook.pdf"], "evidence": ["7 days of written notice"]},
+  {"id": "c02", "q": "What are the core collaboration hours?", "files": ["employee_handbook.pdf"], "evidence": ["11:00 to 16:00"]},
+  {"id": "c03", "q": "Can sick days I did not use be paid out?", "files": ["employee_handbook.pdf"], "evidence": ["is not paid out"]},
+  {"id": "c04", "q": "How long can the main caregiver stay off after a baby arrives?", "files": ["employee_handbook.pdf"], "evidence": ["26 weeks"]},
+  {"id": "c05", "q": "Who gives feedback during a performance review?", "files": ["employee_handbook.pdf"], "evidence": ["two peers"]},
+  {"id": "c06", "q": "By what date must the learning budget be used?", "files": ["employee_handbook.pdf"], "evidence": ["lapses on 31 March"]},
+  {"id": "c07", "q": "Where should I keep my work passwords?", "files": ["it_security_policy.pdf"], "evidence": ["password manager"]},
+  {"id": "c08", "q": "After how long does an idle laptop lock itself?", "files": ["it_security_policy.pdf"], "evidence": ["5 minutes of inactivity"]},
+  {"id": "c09", "q": "Am I allowed to plug in my own USB stick?", "files": ["it_security_policy.pdf"], "evidence": ["USB storage devices"]},
+  {"id": "c10", "q": "Can I paste customer data into any AI tool I like?", "files": ["it_security_policy.pdf"], "evidence": ["unapproved AI tools"]},
+  {"id": "c11", "q": "How fast does security respond to a reported incident?", "files": ["it_security_policy.pdf"], "evidence": ["within 30 minutes", "within 30 minutes."]},
+  {"id": "c12", "q": "What is the nightly hotel limit in a metro city?", "files": ["expense_policy.txt"], "evidence": ["INR 6,500"]},
+  {"id": "c13", "q": "Will the company pay for drinks with alcohol?", "files": ["expense_policy.txt"], "evidence": ["never reimbursed"]},
+  {"id": "c14", "q": "Is there money for my home internet bill?", "files": ["remote_work_policy.txt"], "evidence": ["internet reimbursement"]},
+  {"id": "c15", "q": "How many public holidays are there each year?", "files": ["leave_policy_2026.txt"], "evidence": ["12 public holidays"]},
+  {"id": "c16", "q": "How fast can the robot move?", "files": ["r200_product_faq.txt"], "evidence": ["1.8 metres per second"]},
+  {"id": "c17", "q": "At what battery level does the robot go back to charge?", "files": ["r200_product_faq.txt"], "evidence": ["below 15 percent"]},
+  {"id": "c18", "q": "What temperatures can the R200 work in?", "files": ["r200_product_faq.txt"], "evidence": ["between 5 and 40"]},
+  {"id": "c19", "q": "How often must passwords be changed?", "answerable": false},
+  {"id": "c20", "q": "How much does the R200 itself weigh?", "answerable": false},
+  {"id": "c21", "q": "Is there a company pension plan?", "answerable": false},
+  {"id": "c22", "q": "Are pets allowed in the office?", "answerable": false},
+  {"id": "c23", "q": "Who is the chief executive of Veltrix Labs?", "answerable": false},
+  {"id": "c24", "q": "What is the reimbursement limit for taxi rides?", "answerable": false},
+  {"id": "c25", "q": "How do I fix a leaking kitchen tap?", "answerable": false},
+  {"id": "c26", "q": "What is seventeen multiplied by twenty three?", "answerable": false}
+ ],
+ "ambiguous": [
+  {"id": "a1", "q": "What is the allowance?", "note": "home office, internet or meal allowance"},
+  {"id": "a2", "q": "How long is it?", "note": "no referent at all"},
+  {"id": "a3", "q": "How many days do I get?", "note": "annual leave, sick leave or home working days"},
+  {"id": "a4", "q": "What is the limit?", "note": "hotel cap, working abroad, payload or other"}
+ ]
+}

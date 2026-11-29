@@ -1,0 +1,24 @@
+﻿> Make a ai/ml study plan for 50 hours
+   classifier: {"actions": ["study_plan"], "slots": {"subject": "ai/ml", "available_hours": 50.0}}
+   PLAN subject='ai/ml' hours=50.0 topics=['Introduction to AI and ML', 'Python for Data Science Fundamentals', 'Data Preprocessing and Exploratory Data Analysis', 'Supervised Learning: Regression', 'Supervised Learning: Classification', 'Unsupervised Learning', 'Model Evaluation and Tuning', 'End-to-End ML Project']
+> python study plan
+   classifier: {"actions": ["study_plan"], "slots": {"subject": "python"}}
+    needs_clarification | To build your study plan, please tell me how many hours you have in total.
+> 30 hours
+   classifier: {"actions": ["study_plan"], "slots": {"subject": "python", "available_hours": 30.0}}
+   PLAN subject='python' hours=30.0 topics=['Python Basics and Setup', 'Operators and Expressions', 'Control Flow', 'Data Structures', 'Functions and Scope', 'File I/O']
+> ai/ml
+   classifier: {"actions": ["study_plan"], "slots": {"topics": ["ai", "ml"]}}
+    needs_clarification | To build your study plan, please tell me how many hours you have in total.
+> 50
+   classifier: {"actions": ["study_plan"], "slots": {"subject": "ai, ml", "topics": ["ai", "ml"], "available_hours": 50.0}}
+   PLAN subject='ai, ml' hours=50.0 topics=['ai', 'ml']
+> java
+   classifier: {"actions": ["study_plan"], "slots": {"subject": "java"}}
+    needs_clarification | To build your study plan, please tell me how many hours you have in total.
+> 9
+   classifier: {"actions": ["study_plan"], "slots": {"subject": "java", "available_hours": 9.0}}
+   PLAN subject='java' hours=9.0 topics=['Java Basics and Syntax', 'Control Flow Statements', 'Object-Oriented Programming Foundations', 'Arrays and Collections', 'Exception Handling']
+> goa plan
+   classifier: {"actions": ["study_plan"], "slots": {"subject": "java", "available_hours": 9.0}}
+   PLAN subject='java' hours=9.0 topics=['Java Basics and Syntax', 'Control Flow Statements', 'Object-Oriented Programming Fundamentals', 'Inheritance and Polymorphism', 'Exception Handling', 'Java Collections Framework']

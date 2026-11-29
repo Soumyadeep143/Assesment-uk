@@ -1,0 +1,3 @@
+# Matches the API's MAX_FILE_MB so the upload box does not advertise 200 MB.
+[server]
+maxUploadSize = 10

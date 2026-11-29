@@ -1,0 +1,8 @@
+> Make a study plan for Python, I have 40 hours.
+  ok: Python plan, 40.0h
+> Now make a study plan for world history.
+  needs_clarification: To build your study plan, please tell me how many hours you have in total.
+> 6 hours.
+  ok: world history plan, 6.0h
+> Update my plan to 9 hours.
+  ok: world history plan, 9.0h

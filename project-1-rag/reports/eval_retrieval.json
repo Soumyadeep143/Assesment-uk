@@ -1,0 +1,220 @@
+{
+  "run_at": "2026-11-29T06:53:03+00:00",
+  "python": "3.11.3",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "settings": {
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "chunk_size": 900,
+    "chunk_overlap": 150,
+    "min_similarity": 0.48
+  },
+  "result": {
+    "chunks_indexed": 17,
+    "ranking_methods": {
+      "dense": {
+        "queries": 15,
+        "hit@1": 1.0,
+        "hit@4": 1.0,
+        "mrr@4": 1.0,
+        "not_rank_1": [],
+        "seconds_total": 0.76
+      },
+      "bm25": {
+        "queries": 15,
+        "hit@1": 0.933,
+        "hit@4": 0.933,
+        "mrr@4": 0.933,
+        "not_rank_1": [
+          {
+            "id": "t03",
+            "question": "If I am ill for several days, do I need a doctor's note?",
+            "rank_of_first_relevant": null
+          }
+        ],
+        "seconds_total": 0.82
+      },
+      "hybrid_rrf": {
+        "queries": 15,
+        "hit@1": 1.0,
+        "hit@4": 1.0,
+        "mrr@4": 1.0,
+        "not_rank_1": [],
+        "seconds_total": 0.91
+      },
+      "hybrid_rrf+rerank": {
+        "queries": 15,
+        "hit@1": 1.0,
+        "hit@4": 1.0,
+        "mrr@4": 1.0,
+        "not_rank_1": [],
+        "seconds_total": 18.28
+      }
+    },
+    "embedding_models": {
+      "BAAI/bge-small-en-v1.5": {
+        "hit@1": 1.0,
+        "hit@4": 1.0,
+        "mrr@4": 1.0
+      },
+      "sentence-transformers/all-MiniLM-L6-v2": {
+        "hit@1": 1.0,
+        "hit@4": 1.0,
+        "mrr@4": 1.0
+      }
+    },
+    "chunk_sizes": {
+      "300/50": {
+        "chunks": 24,
+        "hit@1": 0.667,
+        "hit@4": 1.0,
+        "mrr@4": 0.833
+      },
+      "600/100": {
+        "chunks": 19,
+        "hit@1": 0.867,
+        "hit@4": 1.0,
+        "mrr@4": 0.933
+      },
+      "900/150": {
+        "chunks": 17,
+        "hit@1": 1.0,
+        "hit@4": 1.0,
+        "mrr@4": 1.0
+      },
+      "1500/200": {
+        "chunks": 17,
+        "hit@1": 1.0,
+        "hit@4": 1.0,
+        "mrr@4": 1.0
+      }
+    },
+    "gate_on_test": {
+      "threshold": 0.48,
+      "answerable_passed": "15/15",
+      "unanswerable_blocked": "2/5",
+      "balanced_accuracy": 0.7,
+      "details": [
+        {
+          "id": "t01",
+          "best_similarity": 0.846,
+          "answerable": true,
+          "passed_gate": true
+        },
+        {
+          "id": "t02",
+          "best_similarity": 0.907,
+          "answerable": true,
+          "passed_gate": true
+        },
+        {
+          "id": "t03",
+          "best_similarity": 0.618,
+          "answerable": true,
+          "passed_gate": true
+        },
+        {
+          "id": "t04",
+          "best_similarity": 0.743,
+          "answerable": true,
+          "passed_gate": true
+        },
+        {
+          "id": "t05",
+          "best_similarity": 0.566,
+          "answerable": true,
+          "passed_gate": true
+        },
+        {
+          "id": "t06",
+          "best_similarity": 0.676,
+          "answerable": true,
+          "passed_gate": true
+        },
+        {
+          "id": "t07",
+          "best_similarity": 0.702,
+          "answerable": true,
+          "passed_gate": true
+        },
+        {
+          "id": "t08",
+          "best_similarity": 0.541,
+          "answerable": true,
+          "passed_gate": true
+        },
+        {
+          "id": "t09",
+          "best_similarity": 0.718,
+          "answerable": true,
+          "passed_gate": true
+        },
+        {
+          "id": "t10",
+          "best_similarity": 0.56,
+          "answerable": true,
+          "passed_gate": true
+        },
+        {
+          "id": "t11",
+          "best_similarity": 0.788,
+          "answerable": true,
+          "passed_gate": true
+        },
+        {
+          "id": "t12",
+          "best_similarity": 0.908,
+          "answerable": true,
+          "passed_gate": true
+        },
+        {
+          "id": "t13",
+          "best_similarity": 0.806,
+          "answerable": true,
+          "passed_gate": true
+        },
+        {
+          "id": "t14",
+          "best_similarity": 0.808,
+          "answerable": true,
+          "passed_gate": true
+        },
+        {
+          "id": "t15",
+          "best_similarity": 0.745,
+          "answerable": true,
+          "passed_gate": true
+        },
+        {
+          "id": "t16",
+          "best_similarity": 0.704,
+          "answerable": false,
+          "passed_gate": true
+        },
+        {
+          "id": "t17",
+          "best_similarity": 0.734,
+          "answerable": false,
+          "passed_gate": true
+        },
+        {
+          "id": "t18",
+          "best_similarity": 0.701,
+          "answerable": false,
+          "passed_gate": true
+        },
+        {
+          "id": "t19",
+          "best_similarity": 0.393,
+          "answerable": false,
+          "passed_gate": false
+        },
+        {
+          "id": "t20",
+          "best_similarity": 0.401,
+          "answerable": false,
+          "passed_gate": false
+        }
+      ]
+    }
+  }
+}

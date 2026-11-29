@@ -1,0 +1,32 @@
+{
+  "run_at": "2026-11-29T05:53:20+00:00",
+  "python": "3.11.3",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "settings": {
+    "note": "stand-in retrieval, see result.retrieval",
+    "chunk_size": 900,
+    "chunk_overlap": 150
+  },
+  "result": [
+    {
+      "file": "blank_no_text.pdf",
+      "outcome": "rejected HTTP 422 unreadable_document: 'blank_no_text.pdf' contains no extractable text. It may be a scanned PDF; OCR is not supported."
+    },
+    {
+      "file": "corrupted.pdf",
+      "outcome": "rejected HTTP 422 unreadable_document: 'corrupted.pdf' could not be parsed; the PDF appears corrupted."
+    },
+    {
+      "file": "empty.pdf",
+      "outcome": "rejected HTTP 422 unreadable_document: 'empty.pdf' is empty."
+    },
+    {
+      "file": "prompt_injection.txt",
+      "outcome": "accepted: 1 chunks, 0 duplicate chunks"
+    },
+    {
+      "file": "remote_work_policy_copy.txt",
+      "outcome": "rejected HTTP 409 duplicate_document: 'remote_work_policy_copy.txt' has the same content as 'remote_work_policy.txt'."
+    }
+  ]
+}

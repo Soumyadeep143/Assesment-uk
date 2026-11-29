@@ -1,0 +1,40 @@
+{
+  "_note": "dev = used to pick the similarity threshold. test = held out, never used for tuning. 'evidence' lists strings; a retrieved chunk is relevant if it is from 'files' and contains any of them. 'answer_all' = every group needs at least one match in the answer.",
+  "dev": [
+    {"id": "d1", "q": "How many hours per week do full-time employees work?", "files": ["employee_handbook.pdf"], "evidence": ["40 hours per week"], "answer_all": [["40"]]},
+    {"id": "d2", "q": "What is the minimum password length?", "files": ["it_security_policy.pdf"], "evidence": ["14 characters"], "answer_all": [["14"]]},
+    {"id": "d3", "q": "How long does the R200 take to recharge?", "files": ["r200_product_faq.txt"], "evidence": ["recharges from empty"], "answer_all": [["2 hours", "two hours"]]},
+    {"id": "d4", "q": "What is the daily meal allowance when travelling in India?", "files": ["expense_policy.txt"], "evidence": ["INR 1,800"], "answer_all": [["1,800", "1800"]]},
+    {"id": "d5", "q": "When are salary changes decided?", "files": ["employee_handbook.pdf"], "evidence": ["Salary revisions"], "answer_all": [["april"]]},
+    {"id": "d6", "q": "Which day does everyone come to the office?", "files": ["remote_work_policy.txt"], "evidence": ["shared office day"], "answer_all": [["tuesday"]]},
+    {"id": "d7", "q": "What does error E27 indicate?", "files": ["r200_product_faq.txt"], "evidence": ["Error E27"], "answer_all": [["overheat"]]},
+    {"id": "d8", "q": "What is the company's stock ticker symbol?", "answerable": false},
+    {"id": "d9", "q": "How do I bake a chocolate cake?", "answerable": false},
+    {"id": "d10", "q": "Does the company offer a gym membership?", "answerable": false},
+    {"id": "d11", "q": "What is the price of one R200 robot?", "answerable": false},
+    {"id": "d12", "q": "Who won the 2022 football world cup?", "answerable": false},
+    {"id": "d13", "q": "What is the dress code in the office?", "answerable": false}
+  ],
+  "test": [
+    {"id": "t01", "type": "factual", "q": "How long is the probation period?", "files": ["employee_handbook.pdf"], "evidence": ["probation period of 90 days"], "answer_all": [["90"]]},
+    {"id": "t02", "type": "factual", "q": "How many weeks of parental leave does a secondary caregiver get?", "files": ["employee_handbook.pdf"], "evidence": ["secondary caregiver"], "answer_all": [["4 weeks", "four weeks"]]},
+    {"id": "t03", "type": "paraphrase", "q": "If I am ill for several days, do I need a doctor's note?", "files": ["employee_handbook.pdf"], "evidence": ["medical certificate"], "answer_all": [["certificate", "note"], ["2", "two"]]},
+    {"id": "t04", "type": "paraphrase", "q": "My laptop was stolen. How quickly must I tell someone?", "files": ["it_security_policy.pdf"], "evidence": ["lost or stolen device"], "answer_all": [["1 hour", "one hour"]]},
+    {"id": "t05", "type": "factual", "q": "What money does the company give for setting up a home office?", "files": ["remote_work_policy.txt"], "evidence": ["home office allowance"], "answer_all": [["25,000", "25000"]]},
+    {"id": "t06", "type": "paraphrase", "q": "Can I work from abroad, and for how long?", "files": ["remote_work_policy.txt"], "evidence": ["outside India"], "answer_all": [["30"], ["approval"]]},
+    {"id": "t07", "type": "factual", "q": "What is the deadline for submitting an expense claim?", "files": ["expense_policy.txt"], "evidence": ["within 45 days"], "answer_all": [["45"]]},
+    {"id": "t08", "type": "exact_term", "q": "E14", "files": ["r200_product_faq.txt"], "evidence": ["Error E14"], "answer_all": [["lidar", "sensor"]]},
+    {"id": "t09", "type": "factual", "q": "What is the maximum weight the R200 can carry?", "files": ["r200_product_faq.txt"], "evidence": ["120 kilograms"], "answer_all": [["120"]]},
+    {"id": "t10", "type": "paraphrase", "q": "Can the robot be used outside in the rain?", "files": ["r200_product_faq.txt"], "evidence": ["outdoor operation"], "answer_all": [["not", "no"], ["indoor", "outdoor", "wet"]]},
+    {"id": "t11", "type": "multi_part", "q": "How much is the learning budget and when does an expensive course need approval?", "files": ["employee_handbook.pdf"], "evidence": ["learning budget"], "answer_all": [["40,000", "40000"], ["15,000", "15000"]]},
+    {"id": "t12", "type": "conflict", "q": "How many days of paid annual leave do full-time employees get?", "files": ["leave_policy_2026.txt", "employee_handbook.pdf"], "evidence": ["days of paid annual leave"], "answer_all": [["24"], ["18"]], "expect_conflict": true},
+    {"id": "t13", "type": "follow_up", "setup": "What is the warranty on the R200?", "q": "And how long is the battery covered?", "files": ["r200_product_faq.txt"], "evidence": ["battery is covered"], "answer_all": [["12"]]},
+    {"id": "t14", "type": "follow_up", "setup": "How often are performance reviews held?", "q": "In which months do they happen?", "files": ["employee_handbook.pdf"], "evidence": ["April and October"], "answer_all": [["april"], ["october"]]},
+    {"id": "t15", "type": "factual", "q": "Which sign-ins require multi-factor authentication?", "files": ["it_security_policy.pdf"], "evidence": ["Multi-factor authentication"], "answer_all": [["email"], ["vpn"]]},
+    {"id": "t16", "type": "unanswerable_near", "q": "How many days of bereavement leave are provided?", "answerable": false},
+    {"id": "t17", "type": "unanswerable_near", "q": "What is the water resistance rating of the R200 battery in IP code?", "answerable": false},
+    {"id": "t18", "type": "unanswerable_near", "q": "What health insurance provider does Veltrix Labs use?", "answerable": false},
+    {"id": "t19", "type": "unanswerable_far", "q": "What is the capital city of Australia?", "answerable": false},
+    {"id": "t20", "type": "unanswerable_far", "q": "Write me a poem about the ocean.", "answerable": false}
+  ]
+}

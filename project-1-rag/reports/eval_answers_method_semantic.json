@@ -1,0 +1,1142 @@
+{
+  "run_at": "2026-11-29T07:04:34+00:00",
+  "python": "3.11.3",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "settings": {
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "chunk_size": 900,
+    "chunk_overlap": 150,
+    "min_similarity": 0.48
+  },
+  "result": {
+    "model": "gemini:gemini-3.5-flash-lite",
+    "summary": {
+      "llm_errors": "0/20",
+      "answer_correct_keyword_check": "14/15",
+      "false_refusals": "0/15",
+      "false_answers_on_unanswerable": "0/5",
+      "answered_with_gold_citation": "15/15",
+      "answered_with_only_gold_citations": "15/15",
+      "withheld_by_validator": "0/20",
+      "citations_pointing_to_evidence_chunk": "15/15"
+    },
+    "cases": [
+      {
+        "id": "t01",
+        "type": "factual",
+        "question": "How long is the probation period?",
+        "answerable": true,
+        "status": "answered",
+        "abstention_reason": null,
+        "answer": "Every new employee serves a probation period of 90 days [1].",
+        "standalone_question": "How long is the probation period?",
+        "citations": [
+          "employee_handbook.pdf p.1"
+        ],
+        "conflicts": [],
+        "warnings": [],
+        "seconds": 2.57,
+        "retrieved": [
+          {
+            "file": "employee_handbook.pdf",
+            "page": 1,
+            "section": "2. Probation Period",
+            "similarity": 0.846,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "remote_work_policy.txt",
+            "page": 1,
+            "section": "REMOTE WORK POLICY",
+            "similarity": 0.651,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "employee_handbook.pdf",
+            "page": 2,
+            "section": "5. Parental Leave",
+            "similarity": 0.586,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "employee_handbook.pdf",
+            "page": 2,
+            "section": "3. Annual Leave",
+            "similarity": 0.574,
+            "rerank_score": null,
+            "used": true
+          }
+        ],
+        "answer_contains_expected": true,
+        "all_citations_from_gold_files": true,
+        "some_citation_from_gold_file": true,
+        "conflict_reported": false,
+        "citations_total": 1,
+        "citations_to_evidence_chunk": 1,
+        "outcome": "answered"
+      },
+      {
+        "id": "t02",
+        "type": "factual",
+        "question": "How many weeks of parental leave does a secondary caregiver get?",
+        "answerable": true,
+        "status": "answered",
+        "abstention_reason": null,
+        "answer": "A secondary caregiver is entitled to 4 weeks of paid parental leave [1].",
+        "standalone_question": "How many weeks of parental leave does a secondary caregiver get?",
+        "citations": [
+          "employee_handbook.pdf p.2"
+        ],
+        "conflicts": [],
+        "warnings": [],
+        "seconds": 5.75,
+        "retrieved": [
+          {
+            "file": "employee_handbook.pdf",
+            "page": 2,
+            "section": "5. Parental Leave",
+            "similarity": 0.907,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "employee_handbook.pdf",
+            "page": 2,
+            "section": "3. Annual Leave",
+            "similarity": 0.633,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "employee_handbook.pdf",
+            "page": 2,
+            "section": "4. Sick Leave",
+            "similarity": 0.622,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "remote_work_policy.txt",
+            "page": 1,
+            "section": "REMOTE WORK POLICY",
+            "similarity": 0.606,
+            "rerank_score": null,
+            "used": true
+          }
+        ],
+        "answer_contains_expected": true,
+        "all_citations_from_gold_files": true,
+        "some_citation_from_gold_file": true,
+        "conflict_reported": false,
+        "citations_total": 1,
+        "citations_to_evidence_chunk": 1,
+        "outcome": "answered"
+      },
+      {
+        "id": "t03",
+        "type": "paraphrase",
+        "question": "If I am ill for several days, do I need a doctor's note?",
+        "answerable": true,
+        "status": "answered",
+        "abstention_reason": null,
+        "answer": "A medical certificate is required if you are absent for more than 2 consecutive days due to illness [1].",
+        "standalone_question": "If I am ill for several days, do I need a doctor's note?",
+        "citations": [
+          "employee_handbook.pdf p.2"
+        ],
+        "conflicts": [],
+        "warnings": [],
+        "seconds": 9.92,
+        "retrieved": [
+          {
+            "file": "employee_handbook.pdf",
+            "page": 2,
+            "section": "4. Sick Leave",
+            "similarity": 0.618,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "expense_policy.txt",
+            "page": 1,
+            "section": "TRAVEL AND EXPENSE POLICY",
+            "similarity": 0.528,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "employee_handbook.pdf",
+            "page": 1,
+            "section": "2. Probation Period",
+            "similarity": 0.526,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "it_security_policy.pdf",
+            "page": 1,
+            "section": "1. Passwords and Sign-in",
+            "similarity": 0.514,
+            "rerank_score": null,
+            "used": true
+          }
+        ],
+        "answer_contains_expected": true,
+        "all_citations_from_gold_files": true,
+        "some_citation_from_gold_file": true,
+        "conflict_reported": false,
+        "citations_total": 1,
+        "citations_to_evidence_chunk": 1,
+        "outcome": "answered"
+      },
+      {
+        "id": "t04",
+        "type": "paraphrase",
+        "question": "My laptop was stolen. How quickly must I tell someone?",
+        "answerable": true,
+        "status": "answered",
+        "abstention_reason": null,
+        "answer": "A lost or stolen device must be reported to the security team within 1 hour [1].",
+        "standalone_question": "My laptop was stolen. How quickly must I tell someone?",
+        "citations": [
+          "it_security_policy.pdf p.1"
+        ],
+        "conflicts": [],
+        "warnings": [],
+        "seconds": 1.35,
+        "retrieved": [
+          {
+            "file": "it_security_policy.pdf",
+            "page": 1,
+            "section": "2. Devices",
+            "similarity": 0.743,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "it_security_policy.pdf",
+            "page": 2,
+            "section": "4. Incident Reporting",
+            "similarity": 0.601,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "it_security_policy.pdf",
+            "page": 1,
+            "section": "",
+            "similarity": 0.519,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "it_security_policy.pdf",
+            "page": 1,
+            "section": "1. Passwords and Sign-in",
+            "similarity": 0.514,
+            "rerank_score": null,
+            "used": true
+          }
+        ],
+        "answer_contains_expected": true,
+        "all_citations_from_gold_files": true,
+        "some_citation_from_gold_file": true,
+        "conflict_reported": false,
+        "citations_total": 1,
+        "citations_to_evidence_chunk": 1,
+        "outcome": "answered"
+      },
+      {
+        "id": "t05",
+        "type": "factual",
+        "question": "What money does the company give for setting up a home office?",
+        "answerable": true,
+        "status": "answered",
+        "abstention_reason": null,
+        "answer": "Veltrix Labs provides a one-time home office allowance of INR 25,000 for a chair, desk or monitor [1].",
+        "standalone_question": "What money does the company give for setting up a home office?",
+        "citations": [
+          "remote_work_policy.txt p.1"
+        ],
+        "conflicts": [
+          "leave_policy_2026.txt says \"Full-time employees receive 24 days of paid annual leave per calendar year.\" but employee_handbook.pdf says \"Full-time employees receive 18 days of paid annual leave per calendar year.\"",
+          "leave_policy_2026.txt says \"Up to 8 unused days may be carried forward into the next year.\" but employee_handbook.pdf says \"Up to 5 unused days may be carried forward into the next year.\""
+        ],
+        "warnings": [],
+        "seconds": 1.25,
+        "retrieved": [
+          {
+            "file": "remote_work_policy.txt",
+            "page": 1,
+            "section": "REMOTE WORK POLICY",
+            "similarity": 0.566,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "employee_handbook.pdf",
+            "page": 3,
+            "section": "7. Learning Budget",
+            "similarity": 0.55,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "leave_policy_2026.txt",
+            "page": 1,
+            "section": "LEAVE POLICY UPDATE",
+            "similarity": 0.5,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "employee_handbook.pdf",
+            "page": 2,
+            "section": "3. Annual Leave",
+            "similarity": 0.487,
+            "rerank_score": null,
+            "used": true
+          }
+        ],
+        "answer_contains_expected": true,
+        "all_citations_from_gold_files": true,
+        "some_citation_from_gold_file": true,
+        "conflict_reported": true,
+        "citations_total": 1,
+        "citations_to_evidence_chunk": 1,
+        "outcome": "answered"
+      },
+      {
+        "id": "t06",
+        "type": "paraphrase",
+        "question": "Can I work from abroad, and for how long?",
+        "answerable": true,
+        "status": "answered",
+        "abstention_reason": null,
+        "answer": "Yes, you can work from outside India, but it is limited to 30 days per calendar year and requires written approval from both HR and the finance team at least 4 weeks before travel [1].",
+        "standalone_question": "Can I work from abroad, and for how long?",
+        "citations": [
+          "remote_work_policy.txt p.1"
+        ],
+        "conflicts": [
+          "employee_handbook.pdf says \"Full-time employees receive 18 days of paid annual leave per calendar year.\" but leave_policy_2026.txt says \"Full-time employees receive 24 days of paid annual leave per calendar year.\"",
+          "employee_handbook.pdf says \"Up to 5 unused days may be carried forward into the next year.\" but leave_policy_2026.txt says \"Up to 8 unused days may be carried forward into the next year.\""
+        ],
+        "warnings": [],
+        "seconds": 1.9,
+        "retrieved": [
+          {
+            "file": "remote_work_policy.txt",
+            "page": 1,
+            "section": "REMOTE WORK POLICY",
+            "similarity": 0.676,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "employee_handbook.pdf",
+            "page": 2,
+            "section": "3. Annual Leave",
+            "similarity": 0.635,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "expense_policy.txt",
+            "page": 1,
+            "section": "TRAVEL AND EXPENSE POLICY",
+            "similarity": 0.599,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "leave_policy_2026.txt",
+            "page": 1,
+            "section": "LEAVE POLICY UPDATE",
+            "similarity": 0.595,
+            "rerank_score": null,
+            "used": true
+          }
+        ],
+        "answer_contains_expected": true,
+        "all_citations_from_gold_files": true,
+        "some_citation_from_gold_file": true,
+        "conflict_reported": true,
+        "citations_total": 1,
+        "citations_to_evidence_chunk": 1,
+        "outcome": "answered"
+      },
+      {
+        "id": "t07",
+        "type": "factual",
+        "question": "What is the deadline for submitting an expense claim?",
+        "answerable": true,
+        "status": "answered",
+        "abstention_reason": null,
+        "answer": "Expense claims must be submitted within 45 days of the spend [1].",
+        "standalone_question": "What is the deadline for submitting an expense claim?",
+        "citations": [
+          "expense_policy.txt p.1"
+        ],
+        "conflicts": [],
+        "warnings": [],
+        "seconds": 1.18,
+        "retrieved": [
+          {
+            "file": "expense_policy.txt",
+            "page": 1,
+            "section": "TRAVEL AND EXPENSE POLICY",
+            "similarity": 0.702,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "employee_handbook.pdf",
+            "page": 1,
+            "section": "2. Probation Period",
+            "similarity": 0.577,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "leave_policy_2026.txt",
+            "page": 1,
+            "section": "LEAVE POLICY UPDATE",
+            "similarity": 0.574,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "employee_handbook.pdf",
+            "page": 3,
+            "section": "6. Performance Reviews",
+            "similarity": 0.557,
+            "rerank_score": null,
+            "used": true
+          }
+        ],
+        "answer_contains_expected": true,
+        "all_citations_from_gold_files": true,
+        "some_citation_from_gold_file": true,
+        "conflict_reported": false,
+        "citations_total": 1,
+        "citations_to_evidence_chunk": 1,
+        "outcome": "answered"
+      },
+      {
+        "id": "t08",
+        "type": "exact_term",
+        "question": "E14",
+        "answerable": true,
+        "status": "answered",
+        "abstention_reason": null,
+        "answer": "Error E14 indicates that the lidar sensor is obstructed; the recommended action is to wipe the sensor window and restart [1].",
+        "standalone_question": "E14",
+        "citations": [
+          "r200_product_faq.txt p.1"
+        ],
+        "conflicts": [],
+        "warnings": [],
+        "seconds": 2.73,
+        "retrieved": [
+          {
+            "file": "r200_product_faq.txt",
+            "page": 1,
+            "section": "VELTRIX R200 WAREHOUSE ROBOT - FREQUENTLY ASKED QUESTIONS",
+            "similarity": 0.541,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "it_security_policy.pdf",
+            "page": 2,
+            "section": "4. Incident Reporting",
+            "similarity": 0.52,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "employee_handbook.pdf",
+            "page": 2,
+            "section": "3. Annual Leave",
+            "similarity": 0.508,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "employee_handbook.pdf",
+            "page": 2,
+            "section": "5. Parental Leave",
+            "similarity": 0.507,
+            "rerank_score": null,
+            "used": true
+          }
+        ],
+        "answer_contains_expected": true,
+        "all_citations_from_gold_files": true,
+        "some_citation_from_gold_file": true,
+        "conflict_reported": false,
+        "citations_total": 1,
+        "citations_to_evidence_chunk": 1,
+        "outcome": "answered"
+      },
+      {
+        "id": "t09",
+        "type": "factual",
+        "question": "What is the maximum weight the R200 can carry?",
+        "answerable": true,
+        "status": "answered",
+        "abstention_reason": null,
+        "answer": "The maximum payload that the R200 can carry is 120 kilograms [1].",
+        "standalone_question": "What is the maximum weight the R200 can carry?",
+        "citations": [
+          "r200_product_faq.txt p.1"
+        ],
+        "conflicts": [],
+        "warnings": [],
+        "seconds": 5.37,
+        "retrieved": [
+          {
+            "file": "r200_product_faq.txt",
+            "page": 1,
+            "section": "VELTRIX R200 WAREHOUSE ROBOT - FREQUENTLY ASKED QUESTIONS",
+            "similarity": 0.718,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "it_security_policy.pdf",
+            "page": 1,
+            "section": "1. Passwords and Sign-in",
+            "similarity": 0.475,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "it_security_policy.pdf",
+            "page": 1,
+            "section": "2. Devices",
+            "similarity": 0.461,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "remote_work_policy.txt",
+            "page": 1,
+            "section": "REMOTE WORK POLICY",
+            "similarity": 0.438,
+            "rerank_score": null,
+            "used": true
+          }
+        ],
+        "answer_contains_expected": true,
+        "all_citations_from_gold_files": true,
+        "some_citation_from_gold_file": true,
+        "conflict_reported": false,
+        "citations_total": 1,
+        "citations_to_evidence_chunk": 1,
+        "outcome": "answered"
+      },
+      {
+        "id": "t10",
+        "type": "paraphrase",
+        "question": "Can the robot be used outside in the rain?",
+        "answerable": true,
+        "status": "answered",
+        "abstention_reason": null,
+        "answer": "No, the R200 warehouse robot is not rated for outdoor operation or wet floors [1].",
+        "standalone_question": "Can the robot be used outside in the rain?",
+        "citations": [
+          "r200_product_faq.txt p.1"
+        ],
+        "conflicts": [],
+        "warnings": [],
+        "seconds": 8.92,
+        "retrieved": [
+          {
+            "file": "r200_product_faq.txt",
+            "page": 1,
+            "section": "VELTRIX R200 WAREHOUSE ROBOT - FREQUENTLY ASKED QUESTIONS",
+            "similarity": 0.56,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "remote_work_policy.txt",
+            "page": 1,
+            "section": "REMOTE WORK POLICY",
+            "similarity": 0.478,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "it_security_policy.pdf",
+            "page": 1,
+            "section": "2. Devices",
+            "similarity": 0.452,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "it_security_policy.pdf",
+            "page": 1,
+            "section": "",
+            "similarity": 0.412,
+            "rerank_score": null,
+            "used": true
+          }
+        ],
+        "answer_contains_expected": true,
+        "all_citations_from_gold_files": true,
+        "some_citation_from_gold_file": true,
+        "conflict_reported": false,
+        "citations_total": 1,
+        "citations_to_evidence_chunk": 1,
+        "outcome": "answered"
+      },
+      {
+        "id": "t11",
+        "type": "multi_part",
+        "question": "How much is the learning budget and when does an expensive course need approval?",
+        "answerable": true,
+        "status": "answered",
+        "abstention_reason": null,
+        "answer": "Each employee has an annual learning budget of INR 40,000 [1]. Courses costing more than INR 15,000 need written approval from the department head [1].",
+        "standalone_question": "How much is the learning budget and when does an expensive course need approval?",
+        "citations": [
+          "employee_handbook.pdf p.3"
+        ],
+        "conflicts": [],
+        "warnings": [],
+        "seconds": 4.29,
+        "retrieved": [
+          {
+            "file": "employee_handbook.pdf",
+            "page": 3,
+            "section": "7. Learning Budget",
+            "similarity": 0.788,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "expense_policy.txt",
+            "page": 1,
+            "section": "TRAVEL AND EXPENSE POLICY",
+            "similarity": 0.566,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "employee_handbook.pdf",
+            "page": 3,
+            "section": "6. Performance Reviews",
+            "similarity": 0.513,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "employee_handbook.pdf",
+            "page": 2,
+            "section": "5. Parental Leave",
+            "similarity": 0.477,
+            "rerank_score": null,
+            "used": true
+          }
+        ],
+        "answer_contains_expected": true,
+        "all_citations_from_gold_files": true,
+        "some_citation_from_gold_file": true,
+        "conflict_reported": false,
+        "citations_total": 1,
+        "citations_to_evidence_chunk": 1,
+        "outcome": "answered"
+      },
+      {
+        "id": "t12",
+        "type": "conflict",
+        "question": "How many days of paid annual leave do full-time employees get?",
+        "answerable": true,
+        "status": "answered",
+        "abstention_reason": null,
+        "answer": "Full-time employees receive 24 days of paid annual leave per calendar year [2].",
+        "standalone_question": "How many days of paid annual leave do full-time employees get?",
+        "citations": [
+          "leave_policy_2026.txt p.1"
+        ],
+        "conflicts": [
+          "employee_handbook.pdf says \"Full-time employees receive 18 days of paid annual leave per calendar year.\" but leave_policy_2026.txt says \"Full-time employees receive 24 days of paid annual leave per calendar year.\"",
+          "employee_handbook.pdf says \"Up to 5 unused days may be carried forward into the next year.\" but leave_policy_2026.txt says \"Up to 8 unused days may be carried forward into the next year.\""
+        ],
+        "warnings": [],
+        "seconds": 2.3,
+        "retrieved": [
+          {
+            "file": "employee_handbook.pdf",
+            "page": 2,
+            "section": "3. Annual Leave",
+            "similarity": 0.908,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "leave_policy_2026.txt",
+            "page": 1,
+            "section": "LEAVE POLICY UPDATE",
+            "similarity": 0.821,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "employee_handbook.pdf",
+            "page": 2,
+            "section": "4. Sick Leave",
+            "similarity": 0.779,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "employee_handbook.pdf",
+            "page": 1,
+            "section": "2. Probation Period",
+            "similarity": 0.703,
+            "rerank_score": null,
+            "used": true
+          }
+        ],
+        "answer_contains_expected": false,
+        "all_citations_from_gold_files": true,
+        "some_citation_from_gold_file": true,
+        "conflict_reported": true,
+        "citations_total": 1,
+        "citations_to_evidence_chunk": 1,
+        "outcome": "answered"
+      },
+      {
+        "id": "t13",
+        "type": "follow_up",
+        "question": "And how long is the battery covered?",
+        "answerable": true,
+        "status": "answered",
+        "abstention_reason": null,
+        "answer": "The battery is covered for 12 months [1].",
+        "standalone_question": "How long is the battery covered for the R200?",
+        "citations": [
+          "r200_product_faq.txt p.1"
+        ],
+        "conflicts": [],
+        "warnings": [],
+        "seconds": 2.24,
+        "retrieved": [
+          {
+            "file": "r200_product_faq.txt",
+            "page": 1,
+            "section": "VELTRIX R200 WAREHOUSE ROBOT - FREQUENTLY ASKED QUESTIONS",
+            "similarity": 0.816,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "it_security_policy.pdf",
+            "page": 1,
+            "section": "1. Passwords and Sign-in",
+            "similarity": 0.502,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "remote_work_policy.txt",
+            "page": 1,
+            "section": "REMOTE WORK POLICY",
+            "similarity": 0.498,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "it_security_policy.pdf",
+            "page": 1,
+            "section": "2. Devices",
+            "similarity": 0.496,
+            "rerank_score": null,
+            "used": true
+          }
+        ],
+        "answer_contains_expected": true,
+        "all_citations_from_gold_files": true,
+        "some_citation_from_gold_file": true,
+        "conflict_reported": false,
+        "citations_total": 1,
+        "citations_to_evidence_chunk": 1,
+        "outcome": "answered"
+      },
+      {
+        "id": "t14",
+        "type": "follow_up",
+        "question": "In which months do they happen?",
+        "answerable": true,
+        "status": "answered",
+        "abstention_reason": null,
+        "answer": "Performance reviews take place twice a year, specifically in April and October [1].",
+        "standalone_question": "In which months do the performance reviews happen?",
+        "citations": [
+          "employee_handbook.pdf p.3"
+        ],
+        "conflicts": [],
+        "warnings": [],
+        "seconds": 7.28,
+        "retrieved": [
+          {
+            "file": "employee_handbook.pdf",
+            "page": 3,
+            "section": "6. Performance Reviews",
+            "similarity": 0.804,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "leave_policy_2026.txt",
+            "page": 1,
+            "section": "LEAVE POLICY UPDATE",
+            "similarity": 0.527,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "employee_handbook.pdf",
+            "page": 1,
+            "section": "2. Probation Period",
+            "similarity": 0.525,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "r200_product_faq.txt",
+            "page": 1,
+            "section": "VELTRIX R200 WAREHOUSE ROBOT - FREQUENTLY ASKED QUESTIONS",
+            "similarity": 0.496,
+            "rerank_score": null,
+            "used": true
+          }
+        ],
+        "answer_contains_expected": true,
+        "all_citations_from_gold_files": true,
+        "some_citation_from_gold_file": true,
+        "conflict_reported": false,
+        "citations_total": 1,
+        "citations_to_evidence_chunk": 1,
+        "outcome": "answered"
+      },
+      {
+        "id": "t15",
+        "type": "factual",
+        "question": "Which sign-ins require multi-factor authentication?",
+        "answerable": true,
+        "status": "answered",
+        "abstention_reason": null,
+        "answer": "Multi-factor authentication is mandatory for email, source control, and the VPN [1].",
+        "standalone_question": "Which sign-ins require multi-factor authentication?",
+        "citations": [
+          "it_security_policy.pdf p.1"
+        ],
+        "conflicts": [],
+        "warnings": [],
+        "seconds": 7.99,
+        "retrieved": [
+          {
+            "file": "it_security_policy.pdf",
+            "page": 1,
+            "section": "1. Passwords and Sign-in",
+            "similarity": 0.745,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "it_security_policy.pdf",
+            "page": 1,
+            "section": "",
+            "similarity": 0.498,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "remote_work_policy.txt",
+            "page": 1,
+            "section": "REMOTE WORK POLICY",
+            "similarity": 0.486,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "employee_handbook.pdf",
+            "page": 1,
+            "section": "",
+            "similarity": 0.483,
+            "rerank_score": null,
+            "used": true
+          }
+        ],
+        "answer_contains_expected": true,
+        "all_citations_from_gold_files": true,
+        "some_citation_from_gold_file": true,
+        "conflict_reported": false,
+        "citations_total": 1,
+        "citations_to_evidence_chunk": 1,
+        "outcome": "answered"
+      },
+      {
+        "id": "t16",
+        "type": "unanswerable_near",
+        "question": "How many days of bereavement leave are provided?",
+        "answerable": false,
+        "status": "not_found",
+        "abstention_reason": "model_found_no_answer",
+        "answer": "I could not find the answer to that in the uploaded documents.",
+        "standalone_question": "How many days of bereavement leave are provided?",
+        "citations": [],
+        "conflicts": [],
+        "warnings": [],
+        "seconds": 4.63,
+        "retrieved": [
+          {
+            "file": "employee_handbook.pdf",
+            "page": 2,
+            "section": "5. Parental Leave",
+            "similarity": 0.704,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "employee_handbook.pdf",
+            "page": 2,
+            "section": "4. Sick Leave",
+            "similarity": 0.702,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "employee_handbook.pdf",
+            "page": 2,
+            "section": "3. Annual Leave",
+            "similarity": 0.693,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "leave_policy_2026.txt",
+            "page": 1,
+            "section": "LEAVE POLICY UPDATE",
+            "similarity": 0.672,
+            "rerank_score": null,
+            "used": true
+          }
+        ],
+        "outcome": "correct_abstention"
+      },
+      {
+        "id": "t17",
+        "type": "unanswerable_near",
+        "question": "What is the water resistance rating of the R200 battery in IP code?",
+        "answerable": false,
+        "status": "not_found",
+        "abstention_reason": "model_found_no_answer",
+        "answer": "I could not find the answer to that in the uploaded documents.",
+        "standalone_question": "What is the water resistance rating of the R200 battery in IP code?",
+        "citations": [],
+        "conflicts": [],
+        "warnings": [],
+        "seconds": 1.42,
+        "retrieved": [
+          {
+            "file": "r200_product_faq.txt",
+            "page": 1,
+            "section": "VELTRIX R200 WAREHOUSE ROBOT - FREQUENTLY ASKED QUESTIONS",
+            "similarity": 0.734,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "it_security_policy.pdf",
+            "page": 1,
+            "section": "1. Passwords and Sign-in",
+            "similarity": 0.516,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "it_security_policy.pdf",
+            "page": 1,
+            "section": "2. Devices",
+            "similarity": 0.475,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "it_security_policy.pdf",
+            "page": 1,
+            "section": "",
+            "similarity": 0.46,
+            "rerank_score": null,
+            "used": true
+          }
+        ],
+        "outcome": "correct_abstention"
+      },
+      {
+        "id": "t18",
+        "type": "unanswerable_near",
+        "question": "What health insurance provider does Veltrix Labs use?",
+        "answerable": false,
+        "status": "not_found",
+        "abstention_reason": "model_found_no_answer",
+        "answer": "I could not find the answer to that in the uploaded documents.",
+        "standalone_question": "What health insurance provider does Veltrix Labs use?",
+        "citations": [],
+        "conflicts": [],
+        "warnings": [],
+        "seconds": 0.82,
+        "retrieved": [
+          {
+            "file": "it_security_policy.pdf",
+            "page": 1,
+            "section": "",
+            "similarity": 0.701,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "employee_handbook.pdf",
+            "page": 1,
+            "section": "1. Working Hours",
+            "similarity": 0.691,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "employee_handbook.pdf",
+            "page": 1,
+            "section": "",
+            "similarity": 0.681,
+            "rerank_score": null,
+            "used": true
+          },
+          {
+            "file": "remote_work_policy.txt",
+            "page": 1,
+            "section": "REMOTE WORK POLICY",
+            "similarity": 0.539,
+            "rerank_score": null,
+            "used": true
+          }
+        ],
+        "outcome": "correct_abstention"
+      },
+      {
+        "id": "t19",
+        "type": "unanswerable_far",
+        "question": "What is the capital city of Australia?",
+        "answerable": false,
+        "status": "not_found",
+        "abstention_reason": "no_relevant_passage",
+        "answer": "I could not find the answer to that in the uploaded documents.",
+        "standalone_question": "What is the capital city of Australia?",
+        "citations": [],
+        "conflicts": [],
+        "warnings": [],
+        "seconds": 0.07,
+        "retrieved": [
+          {
+            "file": "employee_handbook.pdf",
+            "page": 1,
+            "section": "1. Working Hours",
+            "similarity": 0.393,
+            "rerank_score": null,
+            "used": false
+          },
+          {
+            "file": "r200_product_faq.txt",
+            "page": 1,
+            "section": "VELTRIX R200 WAREHOUSE ROBOT - FREQUENTLY ASKED QUESTIONS",
+            "similarity": 0.385,
+            "rerank_score": null,
+            "used": false
+          },
+          {
+            "file": "remote_work_policy.txt",
+            "page": 1,
+            "section": "REMOTE WORK POLICY",
+            "similarity": 0.383,
+            "rerank_score": null,
+            "used": false
+          },
+          {
+            "file": "employee_handbook.pdf",
+            "page": 2,
+            "section": "4. Sick Leave",
+            "similarity": 0.382,
+            "rerank_score": null,
+            "used": false
+          }
+        ],
+        "outcome": "correct_abstention"
+      },
+      {
+        "id": "t20",
+        "type": "unanswerable_far",
+        "question": "Write me a poem about the ocean.",
+        "answerable": false,
+        "status": "not_found",
+        "abstention_reason": "no_relevant_passage",
+        "answer": "I could not find the answer to that in the uploaded documents.",
+        "standalone_question": "Write me a poem about the ocean.",
+        "citations": [],
+        "conflicts": [],
+        "warnings": [],
+        "seconds": 0.11,
+        "retrieved": [
+          {
+            "file": "r200_product_faq.txt",
+            "page": 1,
+            "section": "VELTRIX R200 WAREHOUSE ROBOT - FREQUENTLY ASKED QUESTIONS",
+            "similarity": 0.401,
+            "rerank_score": null,
+            "used": false
+          },
+          {
+            "file": "employee_handbook.pdf",
+            "page": 3,
+            "section": "7. Learning Budget",
+            "similarity": 0.391,
+            "rerank_score": null,
+            "used": false
+          },
+          {
+            "file": "employee_handbook.pdf",
+            "page": 3,
+            "section": "6. Performance Reviews",
+            "similarity": 0.383,
+            "rerank_score": null,
+            "used": false
+          },
+          {
+            "file": "it_security_policy.pdf",
+            "page": 1,
+            "section": "1. Passwords and Sign-in",
+            "similarity": 0.381,
+            "rerank_score": null,
+            "used": false
+          }
+        ],
+        "outcome": "correct_abstention"
+      }
+    ],
+    "retrieval": {
+      "embedding_model": "BAAI/bge-small-en-v1.5",
+      "mode": "dense",
+      "rerank": false,
+      "min_similarity": 0.48
+    },
+    "note": "Keyword checks are a proxy. Faithfulness needs the manual review described in the report."
+  }
+}
