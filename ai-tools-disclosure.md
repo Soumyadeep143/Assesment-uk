@@ -14,10 +14,10 @@
 - Read the live answers when summarising results. This is not an independent human review.
 - Tested the running applications in a browser (Claude in Chrome) and fixed defects found that way.
 - Made the demonstration video: scripted the browser to record the applications, built the title and summary scenes
-  with HyperFrames, and added on-screen captions.
+  with HyperFrames, added on-screen captions, and wrote the narration.
 
 ## Demonstration video
-The videos have on-screen captions and no narration. The screen recordings
+The narration is a **computer-generated voice** (Kokoro text-to-speech, run locally), not mine. The screen recordings
 show the real applications and were driven by a script. The failures shown in Project 3 were injected on purpose.
 
 ## AI used inside the applications
